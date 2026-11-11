@@ -1,1 +1,1 @@
-Welcome to the IS-2026 wiki!
+[Prvi Izveštaj](Prvi Izveštaj)
