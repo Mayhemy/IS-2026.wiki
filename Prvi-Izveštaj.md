@@ -38,8 +38,13 @@
 
 **Uradjeno za ovaj zadatak:**
 
--
+- Napisan uvod
+- Dijagram svih slučajeva upotrebe
+- Napisana specifikacija slučaja upotrebe "Prijava na sistem"
+- Dijagram slučajeva upotrebe za slučaj upotrebe "Prijava na sistem"
+- BPMN dijagram za saradnju za slučaj upotrebe "Prijava na sistem"
 
 **Planirano za naredni zadatak:**
 
--
+- Opis slučaja upotrebe "Upravljanje zaposlenima i korisničkim nalozima"
+- Opis ostalih slučajeva upotrebe
