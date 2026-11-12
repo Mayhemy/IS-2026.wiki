@@ -28,11 +28,17 @@
 
 **Uradjeno za ovaj zadatak:**
 
--
+- Napisana specifikacija slucaja upotrebe "Upravljanje budzetom i rokovima"
+
+- Dijagram sekvenci za slucaj upotrebe "Upravljanje budzetom i rokovima"
+
+- Dijagram slucajeva upotrebe za slucaj upotrebe "Upravljanje budzetom i rokovima"
+
+- Dijagram aktivnosti za slucaj upotrebe "Upravljanje budzetom i rokovima"
 
 **Planirano za naredni zadatak:**
 
--
+-Opis slucaja upotrebe "Organizacija produkcije filma"
 
 ## Luka Kizić 1114/2026
 
