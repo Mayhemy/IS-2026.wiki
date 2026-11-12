@@ -18,11 +18,21 @@
 
 **Uradjeno za ovaj zadatak:**
 
--
+- Napisana specifikacija slucaja upotrebe "Kreiranje i dodeljivanje zadataka"
+
+- Dijagram slucajeva upotrebe za slucaj upotrebe "Kreiranje i dodeljivanje zadataka"
+
+- Dijagram aktivnosti za slucaj upotrebe "Kreiranje i dodeljivanje zadataka"
+
+- Dodat akter "Clan produkcionog tima" u uvod
 
 **Planirano za naredni zadatak:**
 
--
+- Dijagram sekvenci za slucaj upotrebe "Kreiranje i dodeljivanje zadataka"
+
+- Dijagram stanja zadatka
+
+- Opis ostalih slucajeva upotrebe
 
 ## Bogdan Delić 1113/2026
 
