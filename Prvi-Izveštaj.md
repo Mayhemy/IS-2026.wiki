@@ -24,7 +24,9 @@
 
 - Dijagram aktivnosti za slucaj upotrebe "Kreiranje i dodeljivanje zadataka"
 
-- Dodat akter "Clan produkcionog tima" u uvod
+- Uskladjeni akteri u uvodu sa slucajevima upotrebe svih clanova tima
+
+- Doradjen dijagram svih slucajeva upotrebe da bude uskladjen sa slucajevima upotrebe svih clanova tima
 
 **Planirano za naredni zadatak:**
 
