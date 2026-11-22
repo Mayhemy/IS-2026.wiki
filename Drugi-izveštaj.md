@@ -40,7 +40,11 @@
 ## Luka Kizić 1114/2026
 
 **Uradjeno za ovaj zadatak:**
+- Napisana specifikacija slučaja upotrebe "Kreiranje zaposlenog i korisničkog naloga"
 
+- Dijagram slučajeva upotrebe za slučaj upotrebe "Kreiranje zaposlenog i korisničkog naloga"
+
+- Dijagram sekvenci za slučaj upotrebe "Kreiranje zaposlenog i korisničkog naloga"
 
 **Planirano za naredni zadatak:**
 
