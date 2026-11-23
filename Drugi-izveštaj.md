@@ -40,11 +40,11 @@
 ## Luka Kizić 1114/2026
 
 **Uradjeno za ovaj zadatak:**
-- Napisana specifikacija slučaja upotrebe "Kreiranje zaposlenog i korisničkog naloga" i dodati prateći dijagrami
+- Napisana specifikacija slučaja upotrebe "Kreiranje zaposlenog i korisničkog naloga" i dodati prateći dijagrami (slučaj upotrebe i sekvence)
 
-- Napisana specifikacija slučaja upotrebe "Izmena zaposlenog i korisničkog naloga" i dodati prateći dijagrami
+- Napisana specifikacija slučaja upotrebe "Izmena zaposlenog i korisničkog naloga" i dodati prateći dijagrami (slučaj upotrebe i aktivnosti)
 
-- Napisana specifikacija slučaja upotrebe "Predaja Materijala" i dodati prateći dijagrami
+- Napisana specifikacija slučaja upotrebe "Predaja Materijala" i dodati prateći dijagrami (slučaj upotrebe, stanja i bpmn dijagram saradnje)
 
 
 
