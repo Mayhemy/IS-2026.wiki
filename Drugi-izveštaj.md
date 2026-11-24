@@ -46,7 +46,11 @@
 
 - Napisana specifikacija slučaja upotrebe "Predaja Materijala" i dodati prateći dijagrami (slučaj upotrebe, stanja i bpmn dijagram saradnje)
 
+- Napisana sekcija "Dijagram toka podataka (DFD)" i dodati prateći dijagrami (dijagram konteksta, toka podataka nivo 0)
+
+- Ažuriran glavni dijagram svih slučajeva upotrebe
+
 
 
 **Planirano za naredni zadatak:**
-
+- Celokupan model baze podataka sa svim pratećim dijagramima
