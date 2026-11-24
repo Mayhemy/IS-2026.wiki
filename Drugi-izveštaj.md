@@ -21,11 +21,16 @@
 ## Feđa Filipović 1112/2026
 
 **Uradjeno za ovaj zadatak:**
+- Napisana specifikacija slučaja upotrebe "Pregled i odobravanje materijala" i dodati prateći dijagrami (slučaj upotrebe, aktivnosti, sekvence i stanja)
 
+- Napisana specifikacija slučaja upotrebe "Praćenje napretka projekta" i dodati prateći dijagrami (slučaj upotrebe, aktivnosti i sekvence)
+
+- Dopunjena specifikacija slučaja upotrebe "Kreiranje i dodeljivanje zadataka" i dodati dijagrami sekvence i stanja
+
+- Ažurirani dijagrami slučaja upotrebe i aktivnosti za slučaj upotrebe "Kreiranje i dodeljivanje zadataka"
 
 **Planirano za naredni zadatak:**
-
-
+- Rad na arhitekturi sistema
 
 ## Bogdan Delić 1113/2026
 
