@@ -29,7 +29,7 @@
 
 - Ažurirani dijagrami slučaja upotrebe i aktivnosti za slučaj upotrebe "Kreiranje i dodeljivanje zadataka"
 
-- Azuriran glavni dijagram slucajeva upotrebe
+- Ažuriran glavni dijagram slucajeva upotrebe
 
 **Planirano za naredni zadatak:**
 - Rad na arhitekturi sistema
