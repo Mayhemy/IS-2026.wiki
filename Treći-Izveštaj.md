@@ -32,7 +32,7 @@
 
 **Uradjeno za ovaj zadatak:**
 - Analiza elemenata baze podataka potrebnih za osmišljene slučajeve upotrebe
-- Dijagram baze podataka
+- Nacrtan dijagram baze podataka
 
 **Planirano za naredni zadatak:**
 - Arhitektura sistema
