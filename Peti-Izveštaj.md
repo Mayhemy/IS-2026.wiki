@@ -2,7 +2,7 @@
 
 **Uradjeno za ovaj zadatak:**
 
-- Napravljen korisnički interfejs za veb stranicu studija
+- Osmišljen i napravljen korisnički interfejs za veb stranicu studija
 
 **Planirano za naredni zadatak:**
 
@@ -12,7 +12,7 @@
 
 **Uradjeno za ovaj zadatak:**
 
-- Napravljen korisnički interfejs za veb stranicu studija
+- Osmišljen korisnički interfejs za veb stranicu studija
 
 **Planirano za naredni zadatak:**
 
@@ -22,7 +22,7 @@
 
 **Uradjeno za ovaj zadatak:**
 
-- Napravljen korisnički interfejs za veb stranicu studija
+- Osmišljen korisnički interfejs za veb stranicu studija
 
 **Planirano za naredni zadatak:**
 
@@ -32,7 +32,7 @@
 
 **Uradjeno za ovaj zadatak:**
 
-- Napravljen korisnički interfejs za veb stranicu studija
+- Osmišljen korisnički interfejs za veb stranicu studija
 
 **Planirano za naredni zadatak:**
 
